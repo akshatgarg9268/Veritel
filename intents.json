@@ -1,0 +1,195 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Is anyone there?",
+        "Hola"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there \ud83d\udc4b How can I assist you with Veritel services?",
+        "Welcome back! What do you need help with?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Talk to you later",
+        "Catch you later"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "Talk to you soon!",
+        "Bye \ud83d\udc4b Don\u2019t hesitate to come back if you need help."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Much appreciated",
+        "Thanks a lot",
+        "Thank you so much"
+      ],
+      "responses": [
+        "You're welcome! \ud83d\ude0a",
+        "No problem, happy to help!",
+        "Always here if you need support."
+      ]
+    },
+    {
+      "tag": "network_status",
+      "patterns": [
+        "Check my network",
+        "Is 5G working?",
+        "Why is my internet slow",
+        "Network outage",
+        "Signal problem",
+        "Coverage issue"
+      ],
+      "responses": [
+        "You can check your live network status by entering your PIN code in the Network Status section.",
+        "Run quick diagnostics in the Support page \u2192 \ud83c\udf10 Network Status to identify issues.",
+        "We provide real-time outage updates inside the Support \u2192 Network modal."
+      ]
+    },
+    {
+      "tag": "billing",
+      "patterns": [
+        "Pay my bill",
+        "Check due amount",
+        "Billing issue",
+        "How much do I owe",
+        "Make a payment",
+        "Show my bill"
+      ],
+      "responses": [
+        "Open the \ud83d\udcb3 Billing modal to fetch and pay your bill instantly.",
+        "You can see your due date, amount, and payment methods in the Pay Bill section.",
+        "Bills include GST and any late fees, visible in the Billing modal."
+      ]
+    },
+    {
+      "tag": "plans",
+      "patterns": [
+        "What plans are available",
+        "Change my plan",
+        "Compare plans",
+        "Add data pack",
+        "Roaming packs",
+        "Upgrade plan"
+      ],
+      "responses": [
+        "Browse our \ud83e\uddfe Plans page to compare, switch, or add data packs.",
+        "You can instantly change plans or add-ons via the Plans & Add-ons section.",
+        "International roaming packs are also available in the Plans section."
+      ]
+    },
+    {
+      "tag": "sim_activation",
+      "patterns": [
+        "Activate SIM",
+        "Activate eSIM",
+        "Order SIM",
+        "Port number",
+        "MNP request",
+        "New SIM card"
+      ],
+      "responses": [
+        "Go to SIM & eSIM section to activate your SIM/eSIM with OTP verification.",
+        "Order new SIMs or complete MNP (Porting) requests in the same section.",
+        "Make sure you have Aadhaar/ID last 4 digits ready for verification."
+      ]
+    },
+    {
+      "tag": "tickets",
+      "patterns": [
+        "Create a ticket",
+        "Raise complaint",
+        "Customer support ticket",
+        "Track ticket",
+        "Check my complaint status",
+        "Ticket help"
+      ],
+      "responses": [
+        "You can raise a \ud83c\udfab Ticket in the Support section with your registered number.",
+        "Track ticket progress by entering your Ticket ID in the Track Ticket form.",
+        "Our support team will notify you via SMS/email once there\u2019s an update."
+      ]
+    },
+    {
+      "tag": "faqs",
+      "patterns": [
+        "How do I check data usage",
+        "Why is my speed reduced",
+        "How do I enable roaming",
+        "Roaming activation",
+        "Daily quota exceeded",
+        "International roaming help"
+      ],
+      "responses": [
+        "Check usage via *121#, Veritel app, or Customer Portal.",
+        "Speed reduces after quota is used. Add-ons can be purchased in the Plans section.",
+        "International roaming can be activated in Services \u2192 Roaming packs."
+      ]
+    },
+    {
+      "tag": "account",
+      "patterns": [
+        "Login",
+        "Logout",
+        "My account",
+        "Where is my profile",
+        "Manage account",
+        "Update details"
+      ],
+      "responses": [
+        "Log in via the Login button in the navbar.",
+        "Once logged in, access My Account to manage profile and subscriptions.",
+        "You can securely log out anytime from the Account menu."
+      ]
+    },
+    {
+      "tag": "recharge",
+      "patterns": [
+        "Recharge",
+        "Top up data",
+        "Mobile recharge",
+        "Prepaid recharge",
+        "Postpaid recharge",
+        "Recharge online"
+      ],
+      "responses": [
+        "Use the \ud83d\udcb3 Recharge button on the Support page to quickly recharge.",
+        "Prepaid and postpaid recharges are supported through multiple payment methods.",
+        "Instant data top-ups and validity extensions are available in Recharge."
+      ]
+    },
+    {
+      "tag": "human_support",
+      "patterns": [
+        "Talk to human",
+        "Live agent",
+        "Support staff",
+        "Real person",
+        "Contact support",
+        "I need human help"
+      ],
+      "responses": [
+        "Connecting you to a support representative... \ud83d\udcac",
+        "Our support staff is available 24/7 \u2014 please wait while we transfer you.",
+        "Would you like to raise a ticket instead for faster tracking?"
+      ]
+    }
+  ]
+}
